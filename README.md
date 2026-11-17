@@ -1,5 +1,7 @@
 # 🧠 AI Resume Parser + Scorer
 
+**Live demo:** https://kalif-resume-parser.streamlit.app
+
 Upload a resume, paste a job description, and see how well they match in seconds. It also tells you which keywords from the job post your resume is missing.
 
 Built for job seekers who want to beat ATS filters and recruiters who want a fast first read.
