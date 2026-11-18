@@ -46,4 +46,4 @@ tests/            Unit tests (run with: python -m pytest)
 
 ---
 
-Built by **Kalif Abu** · [LinkedIn](https://linkedin.com/in/kalifabu)
+Built by **Kalif Abu** · [LinkedIn](https://linkedin.com/in/kalif-abu-262430264)
